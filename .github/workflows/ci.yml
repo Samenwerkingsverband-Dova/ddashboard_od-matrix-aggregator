@@ -37,7 +37,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/stichting-crow/dashboarddeelmobiliteit-od-matrix-aggregator
+          images: ghcr.io/samenwerkingsverband-dova/ddashboard_od-matrix-aggregator
           tags: |
             type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}
             type=ref,event=tag
